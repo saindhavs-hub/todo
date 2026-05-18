@@ -1,0 +1,25 @@
+body {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: 18px;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-text {
+  cursor: pointer;
+  flex: 1;
+}
+
+.completed .task-text {
+  text-decoration: line-through;
+  color: #6c757d;
+}
